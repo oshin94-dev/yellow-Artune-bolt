@@ -1,0 +1,7 @@
+project_id = "jbcuzlnsfluyvwlqsvku"
+
+[functions.moderate-message]
+verify_jwt = true
+
+[functions.send-message]
+verify_jwt = true
